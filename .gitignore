@@ -1,0 +1,13 @@
+# Logs
+logs/
+*.log
+
+# Output folders
+Sorted/
+
+# Python cache
+__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db
